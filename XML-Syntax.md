@@ -1,0 +1,1 @@
+iMusic offers an XML syntax for structuring the music into arrangements, looped tracks, regions, variations, motifs etc. Please see separate sections for more detailed information.
