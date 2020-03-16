@@ -7,7 +7,7 @@ Properties can be set using the XML attributes or javascript syntax:
 
 <imusic version="1.0" tempo="60" timeSign="4/4" audioPath="audio" suffix="mp3" quantize="1/8" loopLength="2" fadeTime="0">
   <arrangement select-group="section" select-value="A" selected="true">  
-    <track src="A_bg_1_1a" volume="0.5" />
+    <track src="A_bg_1_1a" volume="0.5"></track>
   </arrangement>
 </imusic>
 
