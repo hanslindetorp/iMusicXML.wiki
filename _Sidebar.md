@@ -6,5 +6,6 @@
 * [[Regions]]
 * [[Motifs]]
 * [[Variations]]
+* [[Properties]]
 #### [[Javascript syntax]]
 * [[File Naming]]
