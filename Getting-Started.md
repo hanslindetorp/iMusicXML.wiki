@@ -18,32 +18,46 @@ i.e.
 ```
 
 ### Configuration:
-Open your XML-document and write the structure of your interactive music.
+Create an XML-document and write the structure of your interactive music. The example below is a simple example with one looped file.
 
-i.e.
 ```XML
-
-```
-
-### Implementation
-Create one section for each loop. Note that you don't need to specify the folder ("audio") or the file extension (".mp3"). They are both default values.
-
-```javascript
 <?xml version="1.0" encoding="UTF-8"?>
-<imusic version="1.0" tempo="60" timeSign="4/4" audioPath="audio" suffix="mp3" loopLength="4" >
-	
-	<arrangement select-group="section" select-value="A" src="A" selected="true" />
-	<arrangement select-group="section" select-value="B" src="B" />		
-	<arrangement select-group="section" select-value="C" src="C" />		
-	<arrangement select-group="section" select-value="D" src="D" />		
-	
+<imusic version="1.0" tempo="60" timeSign="4/4" loopLength="4" >
+  <arrangement src="audio/A.mp3"></arrangement>		
 </imusic>
 ```
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<imusic version="1.0" tempo="60" timeSign="4/4" audioPath="audio" suffix="mp3" loopLength="4" >
+  <arrangement select-group="section" select-value="A" src="audio/A.mp3" selected="true" />
+  <arrangement select-group="section" select-value="B" src="audio/B.mp3" />		
+  <arrangement select-group="section" select-value="C" src="audio/C.mp3" />		
+  <arrangement select-group="section" select-value="D" src="audio/D.mp3" />			
+</imusic>
+```
+
 The Arrangements belongs to the same "select-group" with different values. This is the base for iMusic to play one Arrangement at a time.
-Each Arrangement will now contain one single track. They will all have 4 bars loops. See [Tracks](tracks.md) if you want to add more tracks.
+Each Arrangement will now contain one single track. They will all have 4 bars loops. See [[Tracks]] if you want to add more tracks.
 
 
-Use Javascript for playing, stopping and selecting different Arrangements:
+
+If you want set default values for your audio folder and file extensions, it can be set for all files using the attributes of the imusic-element:
+
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<imusic version="1.0" tempo="60" timeSign="4/4" audioPath="audio" suffix="mp3" loopLength="4" >
+  <arrangement select-group="section" select-value="A" src="A" selected="true" />
+  <arrangement select-group="section" select-value="B" src="B" />		
+  <arrangement select-group="section" select-value="C" src="C" />		
+  <arrangement select-group="section" select-value="D" src="D" />			
+</imusic>
+```
+
+
+
+When your music is structured, it can be controlled using Javascript via the iMusic-object. Here are some examples for playing, stopping and selecting different Arrangements:
 
 ```javascript
 iMusic.play();
@@ -51,3 +65,4 @@ iMusic.play();
 iMusic.stop();
 
 iMusic.select("section", "B");
+```
