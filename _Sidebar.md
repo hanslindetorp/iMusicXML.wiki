@@ -1,4 +1,5 @@
 #### [[XML syntax]]
+* [[Getting Started]]
 * [[Arrangements]]
 * [[Tracks]]
 * [[Regions]]
