@@ -3,5 +3,6 @@
 * [[Tracks]]
 * [[Regions]]
 * [[Motifs]]
+* [[Variations]]
 #### [[Javascript syntax]]
 * [[File Naming]]
