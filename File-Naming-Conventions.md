@@ -1,1 +1,1 @@
-[[Examples|nameofwikipage]]
+[Examples|Drum pattern]
