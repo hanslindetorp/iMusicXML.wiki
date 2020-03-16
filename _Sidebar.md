@@ -1,5 +1,5 @@
 ###[[Home]]
 #### [[XML syntax]]
-*  [[Tracks]]
-####[[Javascript syntax]]
+* [[Tracks]]
+#### [[Javascript syntax]]
 * [[File Naming]]
