@@ -1,4 +1,7 @@
 #### [[XML syntax]]
+* [[Arrangements]]
 * [[Tracks]]
+* [[Regions]]
+* [[Motifs]]
 #### [[Javascript syntax]]
 * [[File Naming]]
