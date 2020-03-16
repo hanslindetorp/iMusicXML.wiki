@@ -1,1 +1,1 @@
-[Examples|Drum pattern]
+[[Examples|Drum pattern]]
