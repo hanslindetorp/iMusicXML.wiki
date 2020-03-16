@@ -1,4 +1,4 @@
-Every [[Region|Regions]] or [[Motif]] can consist of any number or randomly selected files. Just add sources to the element:
+Every [[Region|Regions]] or [[Motif|Motifs]] can consist of any number or randomly selected files. Just add sources to the element:
 
 
 i.e. for [[Tracks]]:
