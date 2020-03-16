@@ -1,1 +1,1 @@
-Examples
+[[Examples|nameofwikipage]]
