@@ -1,6 +1,6 @@
 ## Tracks
 
-In each [Arrangement](Sections.md) there can be any number of Tracks playing back simultaneously in sync.
+In each [[Arrangement]] there can be any number of Tracks playing back simultaneously in sync.
 
 i.e.
 ```XML
