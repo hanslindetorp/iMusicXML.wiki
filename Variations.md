@@ -6,11 +6,11 @@ i.e. for [[Tracks]]:
 ```XML
 <track>
   <region>
-    <source src="var1" />
-    <source src="var2" />
-    <source src="var3" />
-    <source src="var4" />
-    <source src="var5" />
+    <source src="var1"></source>
+    <source src="var2"></source>
+    <source src="var3"></source>
+    <source src="var4"></source>
+    <source src="var5"></source>
   </region>
 </track>	
 
@@ -21,10 +21,10 @@ Or for [[Motifs]]
 
 ```XML
 <motif>
-  <source src="var1" />
-  <source src="var2" />
-  <source src="var3" />
-  <source src="var4" />
+  <source src="var1"></source>
+  <source src="var2"></source>
+  <source src="var3"></source>
+  <source src="var4"></source>
 </motif>
 ```
 
@@ -52,9 +52,9 @@ The propery "active" can be set on a track determining the likeliness for a regi
 
 ```XML
 <track active="0.5">
-  <region src="bar1" />
-  <region src="bar2" />
-  <region src="bar3" />
-  <region src="bar4" />
+  <region src="bar1"></region>
+  <region src="bar2"></region>
+  <region src="bar3"></region>
+  <region src="bar4"></region>
 </track>
 ```
