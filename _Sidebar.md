@@ -1,3 +1,4 @@
+#### [[Home]]
 #### [[XML syntax]]
 * [[Getting Started]]
 * [[Arrangements]]
