@@ -1,10 +1,10 @@
 ## Regions
 
-A track can consist of any number of regions. There are some advantages using several shorter parts on a track compared to a long single part:
+A track can consist of any number of regions. There are some advantages using several shorter regions on a track compared to a long single region:
 
-* Reuse an audio file in several parts to save memory and download time
+* Reuse an audio file in several regions to save memory and download time
 * Make seamless transitions for instruments with transients and audio tails i.e. drums
-* Make random patterns using Parts and [Random features](random.md)
+* Make random patterns using regions and [[Random Variations]]
 
 Use this syntax to create a loopTrack with four regions:
 Note: Set fadeTime="0" and bounce the audio files with audio tails to make all regions play their full length and blend smoothly with each other. 
@@ -37,7 +37,7 @@ i.e. every region is two bars:
 ```
 
 
-Different parts with different length
+Different regions with different length
 ```XML
     <track>
       <region length="1" src="dr_bar1"></region>
@@ -64,7 +64,7 @@ i.e.
 A region can contain any audio before the barline (upbeat) and any data after the length (audio tail). The best result for a drum track is to make sure the decay of the drum sound from the last beat is inluded in the audio file.
 To make sure the audio tail is played back correctly, please set the fadeTime to 0
 
-i.e. a track with four parts (three repeats plus a fill) with a preroll of 1/16th note and the audio tail being played back correctly (without crossfading):
+i.e. a track with four regions (three repeats plus a fill) with a preroll of 1/16th note and the audio tail being played back correctly (without crossfading):
 
 ```XML
     <track loopEnd="4">
