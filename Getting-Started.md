@@ -14,7 +14,7 @@ and specify a XML-file with your musical structure.
 
 i.e.
 ```html
-<script src="interactivemusic.min.js" data-music-structure="imusic.xml"></script>
+<script src="interactivemusic.js" data-music-structure="imusic.xml"></script>
 ```
 
 ### Configuration:
