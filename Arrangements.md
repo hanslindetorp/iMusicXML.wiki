@@ -1,11 +1,12 @@
-iMusic consists of any number of "Arrangments". One Arrangement is like a "Live set" in [Ableton Live](https://www.ableton.com) or a "Theme" in [Elias Studio](https://eliassoftware.com) and can have its own [properties](properties.md) and [tracks](tracks.md).
+iMusic consists of any number of "Arrangments". One Arrangement is like a "Live set" in [Ableton Live](https://www.ableton.com) or a "Theme" in [Elias Studio](https://eliassoftware.com) and can have its own [[properties|Properties]] and [[tracks|Tracks]].
+
 
 The easies way of creating a section and adding a loop is this syntax:
 ```XML
 <arrangement src="loop1"></arrangement>
 ```
 
-You can add different attributes to an arrangement. Please read more on [Properties](properties.md):
+You can add different attributes to an arrangement. Please read more on [[properties|Properties]]:
 ```XML
 <arrangement select-group="section" select-value="A" src="loop1" selected="true"></arrangement>
 ```
