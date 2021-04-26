@@ -1,67 +1,61 @@
-Learn how to install iMusic and implement four loops that can alternate by a javascript call.
+In this getting-started-tutorial you learn how to implement two audio loops into an HTML-project using iMusic. You also learn how to trigger  them using the built-in timing features without a single line of javascript. Finally you learn how to make custom javascript calls and where you can find more information.
 
-### Prepare the audio loops
-* Create a folder called ”audio” in your HTML-project.
-* Put your audio loops (mp3) in the folder. 
-  * There is an audio-folder in this directory including four loops, but if you rather make your own files then...
-  * Bounce your tracks from your DAW into separate (mp3) files
-  * Include audio tail to preserve reverb and sustained notes.
+There is a completed version of the project available at https://hanslindetorp.github.io/imusic/demo/getting-started
 
 
-### Installation:
-Make sure iMusic is included in your HTML-document. Download it from https://github.com/hanslindetorp/imusic. Replace "xx" with the version number of the file and specify a XML-file with your musical structure. 
+### Add iMusic to your project
+* Download the latest imusic_xxx.js file from https://github.com/hanslindetorp/imusic and put it into your HTML root
+* Create an empty XML-file and name it "imusic.xml" in the same folder
+* Edit your index.html-file and add a script-tag referring to the iMusic-files
 
 i.e.
 ```html
 <script src="imusic_xx.js" data-music-structure="imusic.xml"></script>
 ```
 
-### Configuration:
-Create an XML-document and write the structure of your interactive music. The example below is a simple example with one looped file.
+(replace "xxx" with the current version number)
+
+
+### Prepare the audio loops
+* Create two mp3-loops with the same tempo and time signature and the names "A.mp3" and "B.mp3"
+* Put your audio loops (mp3) in a folder called "audio" in your HTML-root
+
+
+### Musical structure:
+* Edit the imusic.xml-file and add the following code
+* Change the tempo, time signature and loopLength to match your audio loops
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <imusic version="1.0" tempo="60" timeSign="4/4" loopLength="4" >
-  <arrangement src="audio/A.mp3"></arrangement>		
+  <arrangement id="A" src="audio/A.mp3"></arrangement>
+  <arrangement id="B" src="audio/B.mp3"></arrangement>			
 </imusic>
 ```
 
-```XML
+### HTML connection
+* Create two buttons in the index.html-file using the following code
+
+```HTML
 <?xml version="1.0" encoding="UTF-8"?>
-<imusic version="1.0" tempo="60" timeSign="4/4" audioPath="audio" suffix="mp3" loopLength="4" >
-  <arrangement select-group="section" select-value="A" src="audio/A.mp3" selected="true" />
-  <arrangement select-group="section" select-value="B" src="audio/B.mp3" />		
-  <arrangement select-group="section" select-value="C" src="audio/C.mp3" />		
-  <arrangement select-group="section" select-value="D" src="audio/D.mp3" />			
+<imusic version="1.0" tempo="60" timeSign="4/4" loopLength="4" >
+  <arrangement id="A" src="audio/A.mp3"></arrangement>
+  <arrangement id="B" src="audio/B.mp3"></arrangement>			
 </imusic>
 ```
 
-The Arrangements belongs to the same "select-group" with different values. This is the base for iMusic to play one Arrangement at a time.
-Each Arrangement will now contain one single track. They will all have 4 bars loops. See [[Tracks]] if you want to add more tracks.
+### Test your project
+iMusic uses XMLHttpRequest to buffer audio data and requires a test-server to work locally. One easy solution is to use "[Web Server For Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)"
+* Make sure your test server points to your HTML root folder
+* Open up the web page in a browser (on the URL http://127.0.0.1:8887/ or similar)
+* Click the buttons to play one loop or the other. Please note that iMusic waits until the next barline and then makes a very short crossfade to the other file.
 
 
+### Learn more
+iMusic is a complex system with many possibilities to create a musical structure that suits your needs.
 
-If you want set default values for your audio folder and file extensions, it can be set for all files using the attributes of the imusic-element:
-
-
-```XML
-<?xml version="1.0" encoding="UTF-8"?>
-<imusic version="1.0" tempo="60" timeSign="4/4" audioPath="audio" suffix="mp3" loopLength="4" >
-  <arrangement select-group="section" select-value="A" src="A" selected="true" />
-  <arrangement select-group="section" select-value="B" src="B" />		
-  <arrangement select-group="section" select-value="C" src="C" />		
-  <arrangement select-group="section" select-value="D" src="D" />			
-</imusic>
-```
-
-
-
-When your music is structured, it can be controlled using Javascript via the iMusic-object. Here are some examples for playing, stopping and selecting different Arrangements:
-
-```javascript
-iMusic.play();
-
-iMusic.stop();
-
-iMusic.select("section", "B");
-```
+Read more about...
+* ...playing several loops at the same time using [[Tracks]]
+* ...triggering [[Sound Effects|Motifs]] and [[Motifs]] in sync with the loops
+* ...creating random [[Variations]]
+* ...accessing iMusic through the [[Javascript-API]]
