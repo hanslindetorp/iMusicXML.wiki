@@ -7,6 +7,9 @@
 * [[Motifs]]
 * [[Variations]]
 * [[Properties]]
+#### HTML
+* [[Events]]
+* [[Variables]]
 #### [[Javascript API]]
 * [[Playback]]
 * [[File Naming]]
