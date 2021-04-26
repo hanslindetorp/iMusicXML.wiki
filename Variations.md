@@ -3,7 +3,7 @@
 Every [[region|Regions]] or [[motif|Motifs]] can consist of any number or randomly selected files. Just add sources to the element:
 
 
-i.e. for [Tracks](tracks.md):
+i.e. for [[Tracks]]:
 
 ```XML
 <track>
@@ -19,7 +19,7 @@ i.e. for [Tracks](tracks.md):
 ```
 
 
-Or for [Motifs](motifs.md)
+Or for [[Motifs]]
 
 ```XML
 <motif>
