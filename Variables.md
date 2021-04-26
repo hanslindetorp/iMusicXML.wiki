@@ -17,5 +17,5 @@ To solo a track in the group (= muting the others), just call iMusic.select(grou
 Note: The change happens at the next barline if nothing else is specified.
 
 ```javascript
-iMusic.select("intensity", "2");
+iMusic.select("intensity", 2);
 ```
