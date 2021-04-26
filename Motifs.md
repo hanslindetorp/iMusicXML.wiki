@@ -64,3 +64,11 @@ Motifs are by default played on the next beat in the music. If you want to chang
 <!-- to bar -->
 <motif quantize="bar" tags="motif1" src="motif1B"></motif>
 ```
+
+A motif can also be used to play sound effects that are not quantized to the beat in the music layer. Then just set quantize to "off":
+
+```XML
+<!-- no quantize -->
+<motif quantize="off" tags="sfx" src="sfx.mp3"></motif>
+```
+
