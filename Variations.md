@@ -54,10 +54,10 @@ The propery "active" can be set on a track determining the likeliness for a regi
 
 ```XML
 <track active="0.5">
-  <region src="bar1"></option>
-  <region src="bar2"></option>
-  <region src="bar3"></option>
-  <region src="bar4"></option>
+  <region src="bar1"></region>
+  <region src="bar2"></region>
+  <region src="bar3"></region>
+  <region src="bar4"></region>
 </track>
 ```
 
