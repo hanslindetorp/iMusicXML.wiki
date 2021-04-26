@@ -9,7 +9,7 @@
 * [[Properties]]
 #### HTML
 * [[Events]]
-* [[Variables]]
 #### [[Javascript API]]
 * [[Playback]]
+* [[Variables]]
 * [[File Naming]]
