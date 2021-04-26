@@ -9,12 +9,11 @@ Learn how to install iMusic and implement four loops that can alternate by a jav
 
 
 ### Installation:
-Make sure iMusic is included in your HTML-document. Download it from https://github.com/hanslindetorp/imusic
-and specify a XML-file with your musical structure.
+Make sure iMusic is included in your HTML-document. Download it from https://github.com/hanslindetorp/imusic. Replace "xx" with the version number of the file and specify a XML-file with your musical structure. 
 
 i.e.
 ```html
-<script src="interactivemusic.js" data-music-structure="imusic.xml"></script>
+<script src="imusic_xx.js" data-music-structure="imusic.xml"></script>
 ```
 
 ### Configuration:
