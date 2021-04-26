@@ -26,7 +26,7 @@ An XML-configuration file contains general information about tempo, time signatu
 
 There are a few fundamental concepts to iMusic that is important to be able to structure the music in a useful way:
 
-#### [[Arrangments]]
+#### [[Arrangements]]
 iMusic consists of one or many arrangements. One Arrangement is like a "Live set" in [Ableton Live](https://www.ableton.com) or a "Theme" in [Elias Studio](https://eliassoftware.com). The simplest form of a an arrangement is one single loop but it can also have complex structure with multiple [[tracks|Tracks]]. 
 
 #### [[Tracks]]
