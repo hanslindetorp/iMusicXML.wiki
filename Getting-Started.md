@@ -1,6 +1,6 @@
 In this getting-started-tutorial you learn how to implement two audio loops into an HTML-project using iMusic. You also learn how to trigger  them using the built-in timing features without a single line of javascript. Finally you learn how to make custom javascript calls and where you can find more information.
 
-There is a completed version of the project available at https://hanslindetorp.github.io/imusic/demo/getting-started
+There is a completed version of the project available at https://hanslindetorp.github.io/imusic/demos/getting-started
 
 
 ### Add iMusic to your project
@@ -37,12 +37,11 @@ i.e.
 * Create two buttons in the index.html-file using the following code
 
 ```HTML
-<?xml version="1.0" encoding="UTF-8"?>
-<imusic version="1.0" tempo="60" timeSign="4/4" loopLength="4" >
-  <arrangement id="A" src="audio/A.mp3"></arrangement>
-  <arrangement id="B" src="audio/B.mp3"></arrangement>			
-</imusic>
+<button data-imusic-play="A">Loop A</button>
+<button data-imusic-play="B">Loop B</button>
+<button data-imusic="stop">STOP</button>
 ```
+The value of the attribute "data-imusic-play" refers to the id set for the different arrangements in imusic.xml.
 
 ### Test your project
 iMusic uses XMLHttpRequest to buffer audio data and requires a test-server to work locally. One easy solution is to use "[Web Server For Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)"
