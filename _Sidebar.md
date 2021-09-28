@@ -5,7 +5,8 @@
 * [[Tracks]]
 * [[Regions]]
 * [[Motifs]]
-* [[Variations]]
+* [[Leadins]]
+* [[Options]]
 * [[Properties]]
 #### HTML
 * [[Events]]
