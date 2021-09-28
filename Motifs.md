@@ -46,12 +46,12 @@ To make Motif use different files selected randomly, just add a list with differ
 
 ```XML
 <motif tags="motif1">
-  <source src="motif1a"></source>
-  <source src="motif1b"></source>
+  <option src="motif1a"></option>
+  <option src="motif1b"></option>
 </motif>
 ```
 
-Read more about random functions: [[Variations]]
+Read more about random functions: [[Options]]
 
 Read more about selecting different files with selection-groups or variables: [Selecting](selecting.md)
 
@@ -59,16 +59,16 @@ Motifs are by default played on the next beat in the music. If you want to chang
 
 ```XML
 <!-- to eight note -->
-<motif quantize="1/8" tags="motif1" src="motif1B"></motif>
+<motif quantize="1/8" class="motif1" src="motif1B"></motif>
 
 <!-- to bar -->
-<motif quantize="bar" tags="motif1" src="motif1B"></motif>
+<motif quantize="bar" class="motif1" src="motif1B"></motif>
 ```
 
 A motif can also be used to play sound effects that are not quantized to the beat in the music layer. Then just set quantize to "off":
 
 ```XML
 <!-- no quantize -->
-<motif quantize="off" tags="sfx" src="sfx.mp3"></motif>
+<motif quantize="off" class="sfx" src="sfx.mp3"></motif>
 ```
 
