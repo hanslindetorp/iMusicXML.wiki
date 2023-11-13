@@ -1,0 +1,1 @@
+Tracks, Motifs and Leadins can relate to each other and share the same "voice". If they do, the motifs/leadins will always mute the track during their playback time. A voice can be any name (using a valid CSS selector)
